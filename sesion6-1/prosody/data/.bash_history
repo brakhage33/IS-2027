@@ -22,3 +22,5 @@ exit
 prosodyctl adduser Emma@ingserv08
 prosodyctl adduser Santiago@ingserv08
 exit
+prosodyctl adduser angel@ingserv08
+exit
