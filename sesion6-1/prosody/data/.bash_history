@@ -24,3 +24,13 @@ prosodyctl adduser Santiago@ingserv08
 exit
 prosodyctl adduser angel@ingserv08
 exit
+ls /var/lib/prosody/
+ls /var/lib/prosody/ingserv08/
+ls /var/lib/prosody/ingserv08/accounts/
+ls /var/lib/prosody/ingserv08/roster/
+ls /var/lib/prosody/ -la
+prosodyctl cert generate ingserv08
+ls /var/lib/prosody/ -la
+exit
+ prosodyctl adduser mario@ingserv08
+exit

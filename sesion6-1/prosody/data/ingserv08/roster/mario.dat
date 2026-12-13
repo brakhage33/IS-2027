@@ -1,0 +1,13 @@
+return {
+	["angel@ingserv08"] = {
+		["ask"] = "subscribe";
+		["groups"] = {
+			["Buddies"] = true;
+		};
+		["subscription"] = "none";
+	};
+	[false] = {
+		["version"] = 5;
+		["pending"] = {};
+	};
+};

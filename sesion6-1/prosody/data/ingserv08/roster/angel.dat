@@ -1,7 +1,9 @@
 return {
 	[false] = {
-		["version"] = 2;
-		["pending"] = {};
+		["version"] = 3;
+		["pending"] = {
+			["mario@ingserv08"] = true;
+		};
 	};
 	["emma@ingserv08"] = {
 		["ask"] = "subscribe";

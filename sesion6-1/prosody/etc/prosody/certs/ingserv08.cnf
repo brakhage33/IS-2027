@@ -4,7 +4,7 @@ localityName = The Internet
 organizationName = Your Organisation
 organizationalUnitName = XMPP Department
 commonName = ingserv08
-emailAddress = xmpp@ingserv08
+emailAddress = uo297118@uniovi.es
 
 [certrequest]
 extendedKeyUsage = serverAuth,clientAuth
