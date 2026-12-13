@@ -1,13 +1,14 @@
 return {
 	["angel@ingserv08"] = {
-		["ask"] = "subscribe";
 		["groups"] = {
 			["Buddies"] = true;
 		};
-		["subscription"] = "none";
+		["subscription"] = "to";
 	};
 	[false] = {
-		["version"] = 5;
-		["pending"] = {};
+		["version"] = 7;
+		["pending"] = {
+			["angel@ingserv08"] = true;
+		};
 	};
 };

@@ -34,3 +34,5 @@ ls /var/lib/prosody/ -la
 exit
  prosodyctl adduser mario@ingserv08
 exit
+prosodyctl adduser bot@ingserv08
+exit

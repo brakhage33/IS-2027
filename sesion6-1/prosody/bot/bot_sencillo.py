@@ -68,8 +68,8 @@ if __name__ == "__main__":
                         format='%(levelname)-8s %(message)s')
 
     # Obtener credenciales
-    jid = "bot@ingserv00"
-    ip = "localhost"
+    jid = "bot@ingserv08"
+    ip = os.environ.get("SERVER", "localhost")
     port = 5222
     clave = os.environ.get("CLAVEBOT")
     if clave is None:
@@ -77,7 +77,7 @@ if __name__ == "__main__":
 
     # Manejo del certificado. Hay que extraer una copia de la que se generó
     # en el servidor
-    cert_file = "localhost.crt"
+    cert_file = os.environ.get("CERT", "../etc/prosody/certs/ingserv08.crt")
     ssl_context = ssl._create_unverified_context()
 
     if os.path.exists(cert_file):

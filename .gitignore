@@ -32,3 +32,6 @@ santiago/
 # Videos sesion 5
 video5/
 content/
+
+# Variables de entorno
+.env
